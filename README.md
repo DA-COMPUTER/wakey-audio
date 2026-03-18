@@ -4,11 +4,11 @@ Static audio assets for the **Wakey!** smart alarm app, served via GitHub Pages.
 
 ## Files
 
-| File | Description |
-|------|-------------|
-| `rain.mp3` | Ambient rain sounds |
-| `nature.mp3` | Ambient nature sounds |
-| `hum.mp3` | Soft ambient hum / drone |
+| File | Description | Link |
+|------|-------------|------|
+| `rain.mp3` | Ambient rain sounds | [▶ Listen](https://da-computer.github.io/wakey-audio/rain.mp3) |
+| `nature.mp3` | Ambient nature sounds | [▶ Listen](https://da-computer.github.io/wakey-audio/nature.mp3) |
+| `hum.mp3` | Soft ambient hum / drone | [▶ Listen](https://da-computer.github.io/wakey-audio/hum.mp3) |
 
 ## Usage
 
